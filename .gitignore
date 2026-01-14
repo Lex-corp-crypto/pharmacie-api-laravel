@@ -1,0 +1,57 @@
+# Laravel
+/vendor/
+/node_modules/
+/public/hot
+/public/storage
+/storage/*.key
+/storage/logs/
+.env
+.env.backup
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+.phpstorm.meta.php
+.php_cs.cache
+.idea
+_ide_helper.php
+
+# Database
+*.sqlite
+database/database.sqlite
+
+# Operating System
+.DS_Store
+Thumbs.db
+*.swp
+
+# VS Code
+.vscode/
+
+# Windows
+ehthumbs.db
+Thumbs.db
+
+# Composer
+composer.phar
+composer.lock
+
+# Laravel specific
+bootstrap/cache/*
+!bootstrap/cache/.gitignore
+
+# Testing
+.phpunit.result.cache
+
+# Development
+_ide_helper.php
+*.log
+*.pid
+*.seed
+*.pid.lock
+
+# Deployment
+*.zip
+*.tar.gz
+*.rar
